@@ -25,7 +25,7 @@
 <main>
 <nav class="top"><a href="privacy-android-vi.html" lang="vi">Tiếng Việt</a></nav>
 <h1>Butter Days for Android: Privacy Policy</h1>
-<p class="soft">In effect from 25 December 2026</p>
+<p class="soft">In effect from 29 December 2026</p>
 
 <div class="card">
 <p><strong>In short</strong></p>
@@ -35,6 +35,7 @@
 <li>Pictures are read on your phone. Two parts of the app made by Google, one that reads pictures and one that handles purchases, send technical reports about themselves to Google. Your notes and pictures are not in them.</li>
 <li>You can have the same notes on all your Android devices. They then travel through your own Google Drive, not through us. This is off until you turn it on.</li>
 <li>Apart from that, the app itself connects to the internet in two cases only: when you add a photo from a web link, and when you bring in a dish from a web link.</li>
+<li>If you put together a day for your diary from photos, your phone’s map service is asked what the <a href="#places">places</a> in them are called.</li>
 </ul>
 </div>
 
@@ -42,14 +43,15 @@
 <p>Butter Days is made by Ngoc Diem Pham (“we”). You can reach us at <a href="mailto:butterdays.support@gmail.com">butterdays.support@gmail.com</a>.</p>
 
 <h2>What the app saves, and where</h2>
-<p>Butter Days saves what you put into it: books and pages, photos, drawings, tasks, sticky notes, moods, water, spending, savings, focus sessions, and your settings. All of it is kept in the app’s own storage on your phone, which other apps cannot open. It is not part of Android’s automatic backup.</p>
+<p>Butter Days saves what you put into it: books and pages, photos, videos, sound recordings, drawings, tasks, sticky notes, moods, water, spending, pay, savings, focus sessions, and your settings. All of it is kept in the app’s own storage on your phone, which other apps cannot open. It is not part of Android’s automatic backup.</p>
 <p>Words you send to Butter Days with the Share button of another app become a sticky note, and are kept like everything else you write.</p>
 <p>Locking a book keeps it closed inside the app. It is not a separate encryption of the book. Your data is protected by your phone and its screen lock.</p>
+<p id="code">If you choose a Butter code for a locked book, the app does not keep the code itself, only a scrambled form of it, to check what you type. With it, the app keeps a key on this phone that stops working when a new fingerprint is added. It contains no fingerprint data. Both stay on this phone, are not in the backup file or in Google Drive, and are deleted with the app.</p>
 <p>If you note the days of your period in the beauty book, they stay on this phone. They are not in the copy described below, and they never go to Google Drive.</p>
 
 <h2 id="copy">A copy you make yourself</h2>
-<p>On Home, the box button opens “Backup”. “Make a backup” puts your books, pictures, tasks, money, moods and the rest into one .zip file. You choose where to save or send it. The app does not send it anywhere by itself.</p>
-<p><strong>The file has no password, and it holds your locked books too, so anyone who has it can read it.</strong></p>
+<p>On Home, tap the gear, then “Backup”. “Make a backup” puts your books, pictures, tasks, money, moods and the rest into one .zip file. You choose where to save or send it. The app does not send it anywhere by itself.</p>
+<p><strong>The file has no password, and it holds your locked books too, so anyone who has it can read it.</strong> Before making the file, the app asks for your fingerprint, your face or your screen lock. If one of your locked books uses your <a href="#code">Butter code</a>, it asks for that code in place of the screen lock. If your phone has no screen lock and no locked book uses the code, it does not ask.</p>
 <p>You can bring a copy back on the same page. Before it does, the app puts aside what was there and keeps it on your phone for 30 days, so you can undo.</p>
 
 <h2>When something leaves your phone</h2>
@@ -61,10 +63,14 @@
 <h3 id="mlkit">Reading pictures</h3>
 <p>Receipts, scanned pages, words in pictures and stickers cut from your photos are all worked out on your phone, with Google’s ML Kit. The pictures and what is found in them are not sent to Google or to us.</p>
 <p>ML Kit does send technical reports to Google, for diagnostics and usage analytics: information about the device and the app, identifiers for this installation of the app, how fast and how often a feature ran, the size of what went in and came out, and error codes. They are encrypted on the way. Google describes them on <a href="https://developers.google.com/ml-kit/android-data-disclosure">this page</a>. The page scanner and the part that finds people and things in photos come from Google Play services, which your phone may download when you first use them.</p>
+<h3 id="places">The names of places</h3>
+<p>When you put together a day for your diary, the app asks the map service of your phone, on most phones Google’s, what the places in your photos are called. It does this for the photos you choose yourself and for those Butter finds. Only the coordinates stored in the photos are sent, not the photos themselves. We do not receive them. The app never follows where you are. If your photos hold no places, nothing is sent.</p>
 <h3>A photo from a web link</h3>
 <p>If you choose “Photo from a link” and enter an address, the app downloads the picture directly from that website. As with any visit to a website, it can see your IP address, the address you asked for, and basic technical details. We do not receive the link or the picture.</p>
 <h3>A dish from a web link</h3>
 <p>If you paste the address of a recipe page, or send one to Butter Days with the Share button, the app opens that page and reads the name of the dish, the ingredients and the steps. An address sent with the Share button is opened the next time you open the app. If the link leads to a video app such as TikTok or YouTube, the app only asks that service for the title of the link, or where a short link leads. As with any visit to a website, that site can see your IP address, the address you asked for, and basic technical details such as your language, your phone model and your version of Android. Words in a picture of a recipe are read on your phone. We do not receive the link, the picture or the recipe.</p>
+<h3 id="aloud">Questions read aloud</h3>
+<p>When you let the app read your study questions aloud, their text goes to the speech service of your phone, on many phones Google’s. Some voices may need the internet. The privacy policy of that service applies.</p>
 <h3>Things you share or export</h3>
 <p>When you share a page, a video, a recipe, a PDF, your spending as a spreadsheet, or a copy of your notes, it goes where you choose to send it. After that, the rules of that app or person apply.</p>
 <h3>Butter Plus</h3>
@@ -79,25 +85,25 @@
 <h2>What the app may ask to use</h2>
 <p>Android asks you first, and Butter Days works without any of these. You can change your mind at any time in the settings of your phone.</p>
 <ul>
-<li><strong>Camera.</strong> To take a photo for your book, to scan a page, and to photograph receipts.</li>
-<li><strong>Microphone.</strong> Only when you wake napping apps early, to hear you blow on the dandelion. The sound is measured on your phone. Nothing is recorded or sent. You can press the screen instead.</li>
-<li><strong>Photos.</strong> You pick pictures in Android’s own photo picker, so the app only sees the ones you pick.</li>
-<li><strong>Fingerprint or face.</strong> To open locked books. Android does the check and tells the app only whether it worked.</li>
-<li><strong>Calendar (Butter Plus, off until you turn it on).</strong> To show your events next to your tasks. The app reads your calendar and never changes it.</li>
-<li><strong>Notifications, alarms and reminders.</strong> For the reminders you turn on, the cooking timer and the end of a focus session. They are made on your phone. The names of your tasks appear in them only if you turn that on.</li>
+<li><strong>Camera.</strong> To take photos, film videos and scan pages for your books, and to read receipts, book covers and other text you photograph. When Butter draws a photo again, it is done on your phone. Photos you use to make Butter look like your cat are looked at on your phone and are not kept.</li>
+<li><strong>Microphone.</strong> To record a sound for a page, or a dream you tell, when you tap record. The recording is kept with your notes, and is part of Google Drive sync and of your backup like the rest of them. The microphone is also used when you wake napping apps early, to hear you blow on the dandelion. That sound is only measured on your phone, never recorded or sent. You can press the screen instead.</li>
+<li><strong>Photos.</strong> You pick pictures in Android’s own photo picker, so the app only sees the ones you pick. There is one exception: with Butter Plus, if you tap “Let Butter find the photos” while putting together a day for your diary, you show the app the folder of your camera. It then looks there for the photos of that day and at where they were taken, and copies only those you put on the page.</li>
+<li><strong>Fingerprint or face.</strong> To open locked books. Android does the check and tells the app only whether it worked. If that does not work, the book opens with your phone’s screen lock or with your <a href="#code">Butter code</a>, whichever you chose for it.</li>
+<li><strong>Calendar (Butter Plus, off until you turn it on).</strong> To show your events next to your tasks. The app reads your calendar and never changes it. Events you tick while putting together a day are written onto the page of your diary.</li>
+<li><strong>Notifications, alarms and reminders.</strong> For the reminders you turn on, the cooking timer and the end of a focus session. They are made on your phone. The names of your tasks appear in them only if you turn that on. A reminder to study also shows the place you entered for it, if you entered one.</li>
 <li><strong>Health Connect (off until you turn it on).</strong> To write what you drink there as water. The app only writes and never reads, <a href="#health">see below</a>.</li>
 <li><strong>Usage access, and showing on top of other apps.</strong> Only if you let other apps nap, see below.</li>
 </ul>
 
 <h2 id="widgets">Widgets</h2>
-<p>Widgets show only numbers and Butter. If you turn on today’s tasks under Tasks, the widget also shows their names, and with Butter Plus your events, so anyone near your phone can read them. Moods, diary pages and spending never appear there.</p>
+<p>Widgets show numbers and Butter. If you turn on today’s tasks under Tasks, the widget also shows their names, and with Butter Plus your events, so anyone near your phone can read them. If you write something under “Your note on top”, it is shown on your lock screen as a silent notification, and on the widget of the day. It stays on this phone and is not in the backup file or in Google Drive. Moods, diary pages and spending never appear there.</p>
 
 <h2 id="receipts">Receipts and water</h2>
 <p>The app keeps the amount and the details you save from a receipt, not the picture. With Butter Plus, the words found in the pictures on your pages are kept on your phone, so that a search can find them. Pictures in locked books are not read for this.</p>
 <p>If you let Butter suggest a water goal, you can enter your weight. It is used for that sum on your phone and is not saved.</p>
 
 <h2>Videos of your pages</h2>
-<p>“Film yourself in this book” makes a video out of the page you have open. It does not record the rest of your screen, and it does not use your camera or your microphone. The film stays on your phone, and the app deletes it when you leave the video page, unless you have saved or sent it.</p>
+<p>“Film yourself in this book” makes a video out of the page you have open. The small camera on Home, in Water and in Focus does the same with the page Butter is on, where sums of money and the names of your tasks are left out. It does not record the rest of your screen, and it does not use your camera or your microphone. The film stays on your phone, and the app deletes it when you leave the video page, unless you have saved or sent it.</p>
 
 <h2 id="health">Health Connect</h2>
 <p>On Android 14 or later you can turn on “Write drinks to Health Connect” in the water settings. It is off until you do, and Android asks you first. The app then writes each drink into Health Connect as water, with its amount and time, so that you can see it there next to the rest of your health data. The permission is used for nothing else.</p>

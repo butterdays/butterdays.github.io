@@ -19,13 +19,14 @@
   .top { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; }
   .soft { color: var(--soft); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px 6px; margin: 24px 0; }
+  .blank { background: #ffe08a; border-radius: 4px; padding: 0 4px; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
 <main>
 <nav class="top"><a href="support.html">Support</a><a href="privacy-vi.html" lang="vi">Tiếng Việt</a></nav>
 <h1>Butter Days: Privacy Policy</h1>
-<p class="soft">In effect from 25 December 2026</p>
+<p class="soft">In effect from 29 December 2026</p>
 
 <div class="card">
 <p><strong>In short</strong></p>
@@ -33,7 +34,9 @@
 <li>There is no account to make, there are no ads, and the app contains no analytics or tracking code.</li>
 <li>What you write in Butter Days is saved on your iPhone. The app does not send it to us, and we have no server that could receive it.</li>
 <li>If you turn it on, your notes also travel through your own iCloud, so that all your devices have the same ones. We cannot read them there.</li>
+<li>If you invite someone to a <a href="#lists">shared list</a>, the people on that list can read it. In a <a href="#study">study group</a>, its people see your name and how long you studied. We see neither.</li>
 <li>The app itself connects to a website in two cases only: when you add a photo from a web link, and when you bring in a dish from a web link.</li>
+<li>If you put together a day for your diary from photos, the app asks Apple what the <a href="#places">places</a> in them are called.</li>
 </ul>
 </div>
 
@@ -41,24 +44,34 @@
 <p>Butter Days is made by Ngoc Diem Pham (“we”). You can reach us at <a href="mailto:butterdays.support@gmail.com">butterdays.support@gmail.com</a>.</p>
 
 <h2>What the app saves, and where</h2>
-<p>Butter Days saves what you put into it: books and pages, photos, drawings, tasks, sticky notes, moods, water, spending, focus sessions, and your settings. All of it is kept in the app’s own storage on your iPhone, which other apps cannot open.</p>
-<p>So that widgets and reminders can work, the app shares a small file with its own widgets on the same iPhone. It holds numbers such as glasses of water, how many tasks are done and the times they are due, your water settings, the dates of your important days, and what Butter is wearing. It does not hold the names of your tasks or of your important days, your moods, or anything from your pages. The one exception for task names is <a href="#lock">your day on the Lock Screen</a>, if you turn it on.</p>
+<p>Butter Days saves what you put into it: books and pages, photos, videos, sound recordings, drawings, tasks, sticky notes, moods, water, spending, pay, savings, focus sessions, and your settings. All of it is kept in the app’s own storage on your iPhone, which other apps cannot open.</p>
+<p>So that widgets and reminders can work, the app shares a small file with its own widgets on the same iPhone. It holds numbers such as glasses of water, how many tasks are done and the times they are due, your water settings, the dates of your important days, how your study days stand, how your shelves look, and what Butter looks like and is wearing. It does not hold the names of your tasks or of your important days, your moods, or anything from your pages. The one exception for task names is <a href="#lock">your day on the Lock Screen</a>, if you turn it on.</p>
 <p id="quick">A sticky note you send with the Share button or with Siri, and a payment that Shortcuts passes on, wait in the same shared place on your iPhone until you next open the app. What you say to Siri is handled by Apple.</p>
-<p>Locking a book with Face ID keeps it closed inside the app. It is not a separate encryption of the book. Your data is protected by your iPhone and its passcode.</p>
+<p>Locking a book keeps it closed inside the app. It is not a separate encryption of the book. Your data is protected by your iPhone and its passcode.</p>
+<p id="code">If you choose a Butter code for your locked books, the app does not keep the code itself, only a scrambled form of it, to check what you type. With it, the app keeps a mark from iOS that changes when Face ID on this iPhone is set up differently. The mark contains no face data. Both are kept in the keychain of this iPhone. They are not sent anywhere, are not part of iCloud sync or of the backup file you make in the app, and do not move to a new iPhone. iOS may keep them after you delete the app. To erase them, tap the gear on Home, open “Locks and Butter code”, and choose the iPhone passcode for every book that uses the code.</p>
 <p id="period">If you note the dates of your period in the beauty book, they are kept apart from everything else, in a file that stays on this iPhone. iCloud sync, the backup file you make in the app and the backup of your iPhone leave it out. If you turn on a reminder, it does not say what it is about.</p>
 
 <h2>Backups of your iPhone</h2>
 <p>If you back up your iPhone with iCloud Backup or to a computer, the data of Butter Days is part of that backup, as with most apps. Dates of your <a href="#period">period</a> are left out. The backup is between you and Apple. We cannot see it.</p>
 
 <h2 id="copy">A copy you make yourself</h2>
-<p>On Home, the box button opens “Backup and sync”. “Make a backup” puts everything into one .zip file: your books, pictures, tasks, money, moods and the rest. You choose where to save or send it. The app does not send it anywhere by itself.</p>
-<p><strong>The file has no password, and it holds your locked books too, so anyone who has it can read it.</strong> If your iPhone has a passcode, the app asks for Face ID or the passcode before making the file.</p>
+<p>On Home, tap the gear, then “Backup and sync”. “Make a backup” puts everything into one .zip file: your books, pictures, tasks, money, moods and the rest. You choose where to save or send it. The app does not send it anywhere by itself.</p>
+<p><strong>The file has no password, and it holds your locked books too, so anyone who has it can read it.</strong> Before making the file, the app asks for Face ID or your iPhone’s passcode. If one of your locked books uses your <a href="#code">Butter code</a>, it asks for Face ID or that code instead. If your iPhone has no passcode and no locked book uses the code, it does not ask.</p>
 <p>You can bring a copy back on the same page. Before it does, the app puts aside what was there and keeps it on your iPhone for 30 days, so you can undo.</p>
 
 <h2>When something leaves your iPhone</h2>
 <h3 id="cloud">The same notes on all your devices</h3>
 <p>This is off until you turn it on under “Backup and sync”. Your books, pictures, tasks, money, moods, water and the rest are then kept in your own iCloud as well, in a private place that belongs to your Apple Account, and your other devices with Butter Days take them from there. This includes locked books. We have no access to it. Apple stores it for you under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>, and it counts toward your iCloud storage.</p>
 <p>The apps you let nap, your permissions and the names of your calendars are not sent. If you turn this off, or delete the app, what is already in iCloud stays there. To take it out, tap “Remove my notes from iCloud” on the same page. The notes stay on your devices.</p>
+<h3 id="lists">A list with someone</h3>
+<p>In Tasks you can make a list to share with others. It is kept in the iCloud of the person who made it, from the moment it is made, and iCloud passes it between the phones. We have no access to it. It holds the name of the list, what is written on it and how often it repeats, and who wrote or ticked each line and when, under the name you enter at “What do they call you?”. Your own tasks, your books and everything else are not part of it.</p>
+<p>Everyone on the list can read and change what is on it. In Apple’s own invitation page you choose whether only the people you invite can join, or anyone who has the link. People on a list may also see each other’s names from their Apple Accounts.</p>
+<p>Whoever made the list can take people off it or delete it for everyone, and the others can leave it. What someone has already seen can stay on their phone. A line you delete disappears from the list at once and is erased from iCloud after 30 days or later. Shared lists are not in the backup file you make in the app, and “Remove my notes from iCloud” does not remove them: use “Delete this list”.</p>
+<h3 id="study">Studying with friends</h3>
+<p>If you make or join a study group, its people see the name you enter at “What do they call you?”, the coat of your cat, how many minutes you studied this week and last week, on how many days this week, and your row of days. They never see what you study. The group is kept in the iCloud of the person who made it, and we have no access to it. People in a group may also see each other’s names from their Apple Accounts.</p>
+<p>If you leave a group, the app removes your name and your numbers from it. Whoever made the group can delete it for everyone. What someone has already seen can stay on their phone.</p>
+<h3 id="places">The names of places</h3>
+<p>When you put together a day for your diary, the app asks Apple’s map service what the places in your photos are called. It does this for the photos you choose yourself and for those Butter finds. It sends Apple only the coordinates stored in the photos, not the photos themselves. We do not receive them. The app never follows where you are. If your photos hold no places, nothing is sent.</p>
 <h3>A photo from a web link</h3>
 <p>If you choose “Photo from a link” and enter an address, the app downloads the picture directly from that website. As with any visit to a website, it can see your IP address, the address you asked for, and basic technical details such as the app’s name and version and your language. It may also set a cookie, which stays in the app’s storage. We do not receive the link or the picture.</p>
 <h3>A dish from a web link</h3>
@@ -67,6 +80,8 @@
 <p>When you share a page, a video, a recipe, a PDF, your spending as a spreadsheet, or a copy of your notes, it goes where you choose to send it. After that, the rules of that app or person apply.</p>
 <h3>Butter Plus</h3>
 <p>Purchases are handled by Apple. The app asks Apple whether you have Butter Plus. We do not receive your name or your payment details. Apple gives us sales reports that do not name you. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+<h3>Rating the app</h3>
+<p>Now and then the app asks Apple to show its own card for rating the app. What you enter there goes to Apple, and the app does not learn whether you rated it. A review you post is public.</p>
 <h3>Crash reports from Apple</h3>
 <p>If you have chosen in your iPhone’s settings to share analytics with app developers, Apple may send us crash reports and usage totals. Apple prepares them so that they do not identify you.</p>
 <h3>When you write to us</h3>
@@ -75,28 +90,29 @@
 <h2>What the app may ask to use</h2>
 <p>iOS asks you first, and Butter Days works without any of these. You can change your mind at any time in the Settings of your iPhone, under Butter Days.</p>
 <ul>
-<li><strong>Camera.</strong> To take a photo or scan a page for your book, and to photograph receipts. When you cut a sticker out of a photo, it is done on your iPhone.</li>
-<li><strong>Microphone.</strong> Only when you stop a focus session early while apps are napping, or wake them early during weekly nap hours, to hear you blow on the dandelion. The sound is measured on your iPhone. Nothing is recorded or sent. You can press the screen instead, or say no to the microphone, and still stop.</li>
-<li><strong>Photos.</strong> You pick pictures in Apple’s own photo picker, so the app only sees the ones you pick. It asks to add to your photos only when you save a picture from the share menu.</li>
-<li><strong>Face ID.</strong> To open locked books. iOS does the check, or asks for your passcode, and tells the app only whether it worked. The app never sees your face data.</li>
-<li><strong>Calendar (Butter Plus, off until you turn it on).</strong> To show your events next to your tasks. The app reads your calendar and never changes it. It saves no copy of your events, unless you put them <a href="#lock">on the Lock Screen</a>.</li>
+<li><strong>Camera.</strong> To take photos, film videos and scan pages for your books, and to read receipts, book covers and other text you photograph. When you cut a sticker out of a photo, or Butter draws a photo again, it is done on your iPhone. Photos you use to make Butter look like your cat are looked at on your iPhone and are not kept.</li>
+<li><strong>Microphone.</strong> To record a sound or a video for a page, or a dream you tell, when you tap record. The recording is kept with your notes, and is part of iCloud sync and of your backup like the rest of them. The microphone is also used when you stop a focus session early while apps are napping, or wake them early during weekly nap hours, to hear you blow on the dandelion. That sound is only measured on your iPhone, never recorded or sent. You can press the screen instead, or say no to the microphone, and still stop.</li>
+<li><strong>Photos.</strong> You pick pictures in Apple’s own photo picker, so the app only sees the ones you pick. There is one exception: with Butter Plus, if you tap “Let Butter find the photos” while putting together a day for your diary, the app asks to read your photos. It then looks only at the photos of that day and at where they were taken, and copies only those you put on the page. You can allow just some photos, or say no. The app asks to add to your photos only when you save a picture or a video there.</li>
+<li><strong>Face ID.</strong> To open locked books. iOS does the check and tells the app only whether it worked. When Face ID does not work, a locked book opens with your iPhone’s passcode or with your <a href="#code">Butter code</a>, whichever you chose for it. iOS asks for the passcode itself. The app never sees your face data or that passcode.</li>
+<li><strong>Calendar (Butter Plus, off until you turn it on).</strong> To show your events next to your tasks. The app reads your calendar and never changes it. It saves no copy of your events, unless you put them <a href="#lock">on the Lock Screen</a> or onto a page of your diary.</li>
 <li><strong>Reminders (Butter Plus).</strong> To show what is in Reminders so you can add items to Tasks. The app never changes Reminders. An item you add is copied into Tasks, and the app remembers which items it has already shown you.</li>
-<li><strong>Notifications.</strong> For the reminders you turn on. They are made on your iPhone. They say how many tasks there are, and show their names only if you turn on “Show task names in notifications” under “Lock Screen” in Tasks. They never show your moods or your pages.</li>
+<li><strong>Notifications.</strong> For the reminders you turn on. They are made on your iPhone. They say how many tasks there are, and show their names only if you turn on “Show task names in notifications” under “Lock Screen” in Tasks. A reminder to study also shows the place you entered for it, if you entered one. Notifications never show your moods or your pages.</li>
 <li><strong>Alarms.</strong> Only when you start a cooking timer, so that it rings even if your iPhone is on silent. If you say no, you get a notification instead.</li>
-<li><strong>Screen recording.</strong> Only when you tap “Film yourself in this book”. The app then records its own screen, and the video shows the open page. Your camera and microphone are not used, and other apps are not recorded. It stops when you tap stop or close the book. The recording stays on your iPhone, and the app deletes it when you leave the video page. Only what you save or send remains.</li>
+<li><strong>Screen recording.</strong> Only when you tap “Film yourself in this book”, or the small camera on Home, in Water or in Focus. The app then records its own screen. The video shows the open page of your book, or the page with Butter on it, where sums of money and the names of your tasks are left out. Your camera and microphone are not used, and other apps are not recorded. It stops when you tap stop, close the book or leave the app. The recording stays on your iPhone, and the app deletes it when you leave the video page. Only what you save or send remains.</li>
 <li><strong>Apple Health (off until you turn it on).</strong> To write what you drink into the Health app as water. The app only writes. It never reads anything from Health.</li>
 <li><strong>Screen Time.</strong> Only if you let other apps nap, see below.</li>
 </ul>
 
 <h2 id="lock">Your day on the Lock Screen</h2>
 <p>This is off until you turn on “Show today’s tasks” under “Lock Screen” in Tasks. While it is on, the names of your unfinished tasks, and of those you ticked recently, are kept in a second file that the app shares with its own widgets, so that today’s can be shown and ticked on your Lock Screen. With Butter Plus you can also turn on calendar events: their names and times for today and the next three days are kept in the same file.</p>
+<p>If you write something under “Your note on top”, it is shown there too, even while the tasks are off, and is kept in the same file. It is not part of iCloud sync or of the backup file you make in the app.</p>
 <p>Anyone near your iPhone can read what is on the Lock Screen. iOS can also show the card elsewhere, such as in the Dynamic Island when you open it up, or on your Apple Watch.</p>
-<p>None of this is sent to us. Turn it off and the file is deleted. While it is on, it can be part of a backup of your iPhone, like the rest of the app’s data. Moods, diary pages and spending never appear there.</p>
+<p>None of this is sent to us. Turn the tasks off and the names are deleted from the file. If you have no note there either, the whole file is deleted. While there is a file, it can be part of a backup of your iPhone, like the rest of the app’s data. Moods, diary pages and spending never appear there.</p>
 
 <h2 id="pay">Payments with Apple Pay</h2>
 <p>If you set up an automation in Apple’s Shortcuts app, it passes the amount and the name of the shop to Butter Days after you pay. The app does not receive your card or its number. You can delete the automation in Shortcuts at any time.</p>
 <h2 id="receipts">Receipts and water</h2>
-<p>Receipts are read on your iPhone. The app keeps the amount and the details you save, not the picture.</p>
+<p>Receipts are read on your iPhone. The app keeps the amount and the details you save, not the picture. With Butter Plus, the words found in the pictures on your pages are kept on your iPhone, so that a search can find them. Pictures in locked books are not read for this.</p>
 <p>If you let Butter suggest a water goal, you can enter your weight. It is used for that sum on your iPhone and is not saved.</p>
 
 <h2 id="nap">Letting other apps nap</h2>
@@ -108,7 +124,7 @@
 
 <h2>Keeping and deleting</h2>
 <p>Your data stays on your iPhone until you delete it. You can delete pages, photos, tasks and books in the app. For its reports, the app keeps a history, such as tasks you have finished, and some of it can stay after you delete the task itself.</p>
-<p>To remove everything, delete the app from your iPhone. If you used <a href="#cloud">iCloud</a>, tap “Remove my notes from iCloud” first. Copies you saved elsewhere, such as in Files, email or a cloud drive, stay until you delete them there. “Offload App” is different: it keeps your data. A backup made earlier may still hold a copy until you delete that backup or a newer one takes its place.</p>
+<p>To remove everything, delete the app from your iPhone. If you used <a href="#cloud">iCloud</a>, tap “Remove my notes from iCloud” first, and delete the <a href="#lists">shared lists</a> and <a href="#study">study groups</a> you made. Copies you saved elsewhere, such as in Files, email or a cloud drive, stay until you delete them there. “Offload App” is different: it keeps your data. A backup made earlier may still hold a copy until you delete that backup or a newer one takes its place.</p>
 <p>Because we hold none of this data, we cannot look it up, correct it, or bring it back for you.</p>
 
 <h2>Children</h2>
